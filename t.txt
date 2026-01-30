@@ -1,0 +1,10 @@
+<template>
+  <router-link :to="to" class="menu-item">
+    <slot name="icon"></slot>
+    <span v-if="isOpen">{{ label }}</span>
+  </router-link>
+</template>
+
+<script setup>
+defineProps(['to', 'label', 'isOpen'])
+</script>
